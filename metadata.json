@@ -1,0 +1,5 @@
+{
+  "name": "Impact Assessment",
+  "description": "A dashboard to analyze media mentions from Firestore, providing a strategic overview, sentiment analysis, and recommended actions for impact assessment.",
+  "requestFramePermissions": []
+}
